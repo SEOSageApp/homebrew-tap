@@ -1,9 +1,9 @@
 cask "seosage" do
   arch arm: "M-series", intel: "Intel"
 
-  version "1.141.178"
-  sha256 arm:   "c7f234dca929852ac443b569d33d28e6ba13e897169c1c2e57e79620dfd0e665",
-         intel: "1356c7166c90ae98fc5790673f2d6b52068d550744ccfc16e3af8c92544e3072"
+  version "1.141.179"
+  sha256 arm:   "798e882c31ad1c4133cf4742885d583daffc4aeac39270131b362a2fe90780ee",
+         intel: "f9ae5a2e14e2008378bd2ad352623b6112459956ef93b54e51140ce00c923e11"
 
   url "https://seosage.co/downloads/SEOSage-#{version}-Mac-#{arch}.dmg"
   name "SEOSage"
